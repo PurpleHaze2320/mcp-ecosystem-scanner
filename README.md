@@ -8,7 +8,7 @@
 > The most comprehensive automated registry of [Model Context Protocol](https://modelcontextprotocol.io/) servers.
 > Discovers, validates, and quality-scores every MCP server on GitHub — daily.
 
-> **473** servers catalogued | **10** categories | Last scan: **2026-12-31 15:18 UTC**
+> **473** servers catalogued | **10** categories | Last scan: **2027-01-01 15:49 UTC**
 
 ## Why This Exists
 
@@ -28,12 +28,12 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | Total MCP Servers | **473** |
 | Combined GitHub Stars | **1.8M** |
 | Average Quality Score | **16.3/100** |
-| New This Month | **3** |
+| New This Month | **5** |
 | Categories | **10** |
 
 **Languages:** **TypeScript**: 221 · **Python**: 207 · **Go**: 12 · **JavaScript**: 8 · **Unknown**: 8 · **C#**: 3
 
-**Transports:** `stdio`: 264 · `sse`: 380 · `streamable-http`: 153 · `unknown`: 55
+**Transports:** `stdio`: 267 · `sse`: 380 · `streamable-http`: 153 · `unknown`: 53
 
 ---
 
@@ -43,7 +43,9 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 |--------|-------|----------|----------|---------|
 | [opentv](https://github.com/nexu-io/opentv) | ⭐ 3.0k | TypeScript | `files` | ░░░░░░░░░░ 0 |
 | [k-graph-saas](https://github.com/KrisWuli006/k-graph-saas) | ⭐ 1.9k | Python | `ai-ml` | ░░░░░░░░░░ 0 |
-| [make-mcp](https://github.com/Ilhamyildiz62/make-mcp) | ⭐ 579 | Rust | `ai-ml` | ░░░░░░░░░░ 0 |
+| [folkbench-mcp](https://github.com/realMatthewhsu/folkbench-mcp) | ⭐ 1.2k | TypeScript | `ai-ml` | ░░░░░░░░░░ 0 |
+| [make-mcp](https://github.com/Ilhamyildiz62/make-mcp) | ⭐ 637 | Rust | `ai-ml` | ░░░░░░░░░░ 0 |
+| [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers) | ⭐ 217 | Python | `security` | ░░░░░░░░░░ 0 |
 
 ---
 
@@ -52,48 +54,48 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | Rank | Server | Quality | Stars | Description | Category | Transport |
 |------|--------|---------|-------|-------------|----------|-----------|
 | 1 | [private-gpt](https://github.com/zylon-ai/private-gpt) | █████████░ **90** | 57.7k | Complete API layer for private AI applications on local models: RAG, s | `ai-ml` | `SSE` |
-| 2 | [bla](https://github.com/qybaihe/bla) | █████████░ **90** | 9.5k | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP  | `data` | `SSE` |
-| 3 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | █████████░ **90** | 6.8k | Programmatic access to Gemini Notebook - via command-line interface (C | `other` | `SSE` |
+| 2 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | █████████░ **90** | 22.2k | 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker  | `data` | `SSE` |
+| 3 | [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) | █████████░ **90** | 4.5k | Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel | `ai-ml` | `stdio` `SSE` `HTTP` |
 | 4 | [dembrandt](https://github.com/dembrandt/dembrandt) | █████████░ **90** | 4.4k | Extract any website's design system in one command: DESIGN.md, design  | `web` | `stdio` `SSE` |
-| 5 | [Douyin_TikTok_Download_API](https://github.com/Evil0ctal/Douyin_TikTok_Download_API) | █████████░ **90** | 22.2k | 🚀 自托管的抖音、TikTok 数据采集与无水印视频下载 API，支持 AI agent 通过 MCP 调用与离线语音转文字，Docker  | `data` | `SSE` |
-| 6 | [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) | █████████░ **90** | 4.5k | Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel | `ai-ml` | `stdio` `SSE` `HTTP` |
-| 7 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | █████████░ **90** | 41.7k | Playwright MCP server | `web` | `stdio` `SSE` |
+| 5 | [bla](https://github.com/qybaihe/bla) | █████████░ **90** | 9.5k | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP  | `data` | `SSE` |
+| 6 | [gemini-notebook-mcp-cli](https://github.com/jacob-bd/gemini-notebook-mcp-cli) | █████████░ **90** | 6.8k | Programmatic access to Gemini Notebook - via command-line interface (C | `other` | `SSE` |
+| 7 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | █████████░ **90** | 31.4k | An autonomous agent that conducts deep research on any data using any  | `ai-ml` | `SSE` |
 | 8 | [AiSOC](https://github.com/beenuar/AiSOC) | █████████░ **90** | 10.1k | Open-source AI Security Operations Center: alert fusion, LLM-agent tri | `dev-tools` | `SSE` |
 | 9 | [FinanceToolkit](https://github.com/JerBouma/FinanceToolkit) | █████████░ **90** | 5.7k | Transparent, open-source financial analysis in Python with 1,400+ metr | `dev-tools` | `SSE` |
-| 10 | [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | █████████░ **90** | 5.1k | MCP server integration for DaVinci Resolve Studio | `dev-tools` | `stdio` `SSE` |
-| 11 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | █████████░ **90** | 29.2k | 🚀 The fast, Pythonic way to build MCP servers and clients. | `ai-ml` | `SSE` |
-| 12 | [KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) | █████████░ **90** | 4.2k | KiCAD MCP is a Model Context Protocol (MCP) implementation that enable | `dev-tools` | `stdio` `SSE` |
+| 10 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | █████████░ **90** | 41.7k | Playwright MCP server | `web` | `stdio` `SSE` |
+| 11 | [davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | █████████░ **90** | 5.1k | MCP server integration for DaVinci Resolve Studio | `dev-tools` | `stdio` `SSE` |
+| 12 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | █████████░ **90** | 29.2k | 🚀 The fast, Pythonic way to build MCP servers and clients. | `ai-ml` | `SSE` |
 | 13 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | █████████░ **89** | 37.8k | Draw and edit draw.io diagrams by chatting with an AI. Web app, deskto | `ai-ml` | `SSE` |
-| 14 | [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | █████████░ **89** | 31.4k | An autonomous agent that conducts deep research on any data using any  | `ai-ml` | `SSE` |
+| 14 | [KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) | █████████░ **89** | 4.2k | KiCAD MCP is a Model Context Protocol (MCP) implementation that enable | `dev-tools` | `stdio` `SSE` |
 | 15 | [datamodel-code-generator](https://github.com/datamodel-code-generator/datamodel-code-generator) | █████████░ **89** | 4.1k | Generate Pydantic v2 models, dataclasses, TypedDict, and msgspec.Struc | `other` | `SSE` |
 | 16 | [remove-ai-watermarks](https://github.com/wiltodelta/remove-ai-watermarks) | █████████░ **89** | 7.0k | Remove visible and invisible AI watermarks from images, video, audio,  | `other` | `stdio` `SSE` |
-| 17 | [agent-device](https://github.com/callstack/agent-device) | █████████░ **89** | 6.0k | Open source device layer for AI coding agents: a CLI, MCP server, and  | `other` | `stdio` `SSE` |
+| 17 | [headroom](https://github.com/headroomlabs-ai/headroom) | █████████░ **89** | 82.9k | Compress tool outputs, logs, files, and RAG chunks before they reach t | `ai-ml` | `SSE` |
 | 18 | [EvoScientist](https://github.com/EvoScientist/EvoScientist) | █████████░ **89** | 5.1k | 🔬 Harness Vibe Research with Self-evolving AI Scientists | `dev-tools` | `SSE` |
-| 19 | [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | █████████░ **89** | 4.5k | An MCP server plus a CLI tool that indexes local code into a graph dat | `data` | `stdio` `SSE` `HTTP` |
-| 20 | [headroom](https://github.com/headroomlabs-ai/headroom) | █████████░ **89** | 82.8k | Compress tool outputs, logs, files, and RAG chunks before they reach t | `ai-ml` | `SSE` |
+| 19 | [agent-device](https://github.com/callstack/agent-device) | █████████░ **89** | 6.0k | Open source device layer for AI coding agents: a CLI, MCP server, and  | `other` | `stdio` `SSE` |
+| 20 | [worldmonitor](https://github.com/koala73/worldmonitor) | █████████░ **89** | 96.7k | Open-source real-time global intelligence dashboard, REST API, and MCP | `other` | `SSE` `HTTP` |
 | 21 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | █████████░ **89** | 23.5k | MCP server that lets Claude, ChatGPT, Cursor and other AI assistants o | `other` | `SSE` |
-| 22 | [worldmonitor](https://github.com/koala73/worldmonitor) | █████████░ **89** | 96.6k | Open-source real-time global intelligence dashboard, REST API, and MCP | `other` | `SSE` `HTTP` |
-| 23 | [ouroboros](https://github.com/Q00/ouroboros) | █████████░ **89** | 6.5k | Agent OS: the agent gets smarter on its own. We just hold the line: In | `ai-ml` | — |
+| 22 | [ouroboros](https://github.com/Q00/ouroboros) | █████████░ **89** | 6.5k | Agent OS: the agent gets smarter on its own. We just hold the line: In | `ai-ml` | — |
+| 23 | [tabularis](https://github.com/TabularisDB/tabularis) | █████████░ **89** | 5.9k | Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite an | `data` | `stdio` `SSE` |
 | 24 | [mcp-server-chart](https://github.com/antvis/mcp-server-chart) | █████████░ **89** | 4.5k | 🤖 A visualization mcp & skills contains 25+ visual charts using @antvi | `ai-ml` | `stdio` `SSE` |
-| 25 | [critical](https://github.com/addyosmani/critical) | █████████░ **89** | 10.3k | Extract & Inline Critical-path CSS in HTML pages | `other` | `stdio` `SSE` |
-| 26 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | █████████░ **89** | 6.3k | MCP server for Atlassian tools (Confluence, Jira) | `productivity` | `SSE` |
-| 27 | [tabularis](https://github.com/TabularisDB/tabularis) | █████████░ **89** | 5.9k | Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite an | `data` | `stdio` `SSE` |
-| 28 | [fast-agent](https://github.com/evalstate/fast-agent) | █████████░ **89** | 4.0k | Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A | `other` | `stdio` `SSE` `HTTP` |
-| 29 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | █████████░ **89** | 16.5k | MCP server to provide Figma layout information to AI coding agents lik | `other` | `stdio` |
-| 30 | [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | █████████░ **89** | 13.4k | MCP Server for Computer Use in Windows | `other` | `stdio` `SSE` `HTTP` |
+| 25 | [fast-agent](https://github.com/evalstate/fast-agent) | █████████░ **89** | 4.0k | Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A | `other` | `stdio` `SSE` `HTTP` |
+| 26 | [critical](https://github.com/addyosmani/critical) | █████████░ **89** | 10.3k | Extract & Inline Critical-path CSS in HTML pages | `other` | `stdio` `SSE` |
+| 27 | [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | █████████░ **89** | 4.5k | An MCP server plus a CLI tool that indexes local code into a graph dat | `data` | `stdio` `SSE` `HTTP` |
+| 28 | [registry](https://github.com/modelcontextprotocol/registry) | █████████░ **89** | 7.6k | A community driven registry service for Model Context Protocol (MCP) s | `files` | `SSE` |
+| 29 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | █████████░ **89** | 6.3k | MCP server for Atlassian tools (Confluence, Jira) | `productivity` | `SSE` |
+| 30 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | █████████░ **89** | 16.5k | MCP server to provide Figma layout information to AI coding agents lik | `other` | `stdio` |
 
 ---
 
 ## 📂 Servers by Category
 
-### Ai Ml (86 servers)
+### Ai Ml (88 servers)
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
-| [headroom](https://github.com/headroomlabs-ai/headroom) | ⭐ 82.8k | 89 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20 |
+| [headroom](https://github.com/headroomlabs-ai/headroom) | ⭐ 82.9k | 89 | Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20 |
 | [private-gpt](https://github.com/zylon-ai/private-gpt) | ⭐ 57.7k | 90 | Complete API layer for private AI applications on local models: RAG, skills, too |
 | [next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | ⭐ 37.8k | 89 | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and |
-| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ⭐ 31.4k | 89 | An autonomous agent that conducts deep research on any data using any LLM provid |
+| [gpt-researcher](https://github.com/assafelovic/gpt-researcher) | ⭐ 31.4k | 90 | An autonomous agent that conducts deep research on any data using any LLM provid |
 | [fastmcp](https://github.com/PrefectHQ/fastmcp) | ⭐ 29.2k | 90 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
 | [Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | ⭐ 17.4k | 69 | Agent framework and applications built upon Qwen>=3.0, featuring Function Callin |
 | [pal-mcp-server](https://github.com/BeehiveInnovations/pal-mcp-server) | ⭐ 11.9k | 83 | The power of Claude Code / GeminiCLI / CodexCLI + [Gemini / OpenAI / OpenRouter  |
@@ -101,11 +103,11 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | [mcp-agent](https://github.com/lastmile-ai/mcp-agent) | ⭐ 8.6k | 70 | Build effective agents using Model Context Protocol and simple workflow patterns |
 | [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) | ⭐ 7.8k | 74 | The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP  |
 | [vapi-network](https://github.com/vAPI-Network/vapi-network) | ⭐ 6.9k | 74 | Open-source client for AI agents on vAPI: post tasks, do work and get paid from  |
-| [awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | ⭐ 6.5k | 57 | Tutorials, Guides and Agent Skills Directories |
+| [awesome-agent-skills](https://github.com/heilcheng/awesome-agent-skills) | ⭐ 6.6k | 57 | Tutorials, Guides and Agent Skills Directories |
 | [ouroboros](https://github.com/Q00/ouroboros) | ⭐ 6.5k | 89 | Agent OS: the agent gets smarter on its own. We just hold the line: Interview-ga |
 | [awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) | ⭐ 5.9k | 25 | Awesome MCP Servers - A curated list of Model Context Protocol servers |
 | [5ire](https://github.com/nanbingxyz/5ire) | ⭐ 5.4k | 88 | 5ire is a cross-platform desktop AI assistant, MCP client. It compatible with ma |
-| *...and 71 more* | | | |
+| *...and 73 more* | | | |
 
 ### Cloud (8 servers)
 
@@ -128,7 +130,7 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | [bla](https://github.com/qybaihe/bla) | ⭐ 9.5k | 90 | 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & C |
 | [tabularis](https://github.com/TabularisDB/tabularis) | ⭐ 5.9k | 89 | Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreS |
 | [CodeGraphContext](https://github.com/CodeGraphContext/CodeGraphContext) | ⭐ 4.5k | 89 | An MCP server plus a CLI tool that indexes local code into a graph database to p |
-| [dbhub](https://github.com/bytebase/dbhub) | ⭐ 4.2k | 75 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
+| [dbhub](https://github.com/bytebase/dbhub) | ⭐ 4.2k | 74 | Token conscious database MCP server for Postgres, MySQL, SQL Server, Oracle, Mar |
 | [FlyEnv](https://github.com/xpf0000/FlyEnv) | ⭐ 3.4k | 0 | Native local development environment for Windows, macOS & Linux. A modern altern |
 | [carbon](https://github.com/crbnos/carbon) | ⭐ 2.9k | 0 | Open-source manufacturing ERP, MES and QMS. Quoting, MRP, inventory, shop floor, |
 | [mcp-server-mysql](https://github.com/benborla/mcp-server-mysql) | ⭐ 2.2k | 0 | A Model Context Protocol server that provides read-only access to MySQL database |
@@ -145,8 +147,8 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
-| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | ⭐ 31.3k | 86 | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns |
-| [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | ⭐ 25.3k | 88 | The official Python SDK for Model Context Protocol servers and clients |
+| [SkillSpector](https://github.com/NVIDIA/SkillSpector) | ⭐ 31.5k | 86 | Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns |
+| [python-sdk](https://github.com/modelcontextprotocol/python-sdk) | ⭐ 25.4k | 88 | The official Python SDK for Model Context Protocol servers and clients |
 | [hexstrike-ai](https://github.com/0x4m4/hexstrike-ai) | ⭐ 17.6k | 35 | HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, G |
 | [TREK](https://github.com/liketrek/TREK) | ⭐ 16.7k | 75 | The most complete open-source travel planner: real-time collaboration, bookings, |
 | [typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) | ⭐ 14.0k | 87 | The official TypeScript SDK for Model Context Protocol servers and clients |
@@ -176,7 +178,7 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | [nexting](https://github.com/Nexting-ai/nexting) | ⭐ 2.3k | 0 | Not static workflows. Live agent scheduling. Open-source scheduler, MCP server,  |
 | [css](https://github.com/master-co/css) | ⭐ 2.0k | 0 | A markup-driven CSS orchestration language for developers and AI agents. |
 | [usb-rea](https://github.com/emirmrkaljevic/usb-rea) | ⭐ 1.8k | 0 | Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol  |
-| [mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) | ⭐ 698 | 0 | Go server implementing Model Context Protocol (MCP) for filesystem operations. |
+| [mcp-filesystem-server](https://github.com/mark3labs/mcp-filesystem-server) | ⭐ 699 | 0 | Go server implementing Model Context Protocol (MCP) for filesystem operations. |
 | [mcp-server-spec-driven-development](https://github.com/formulahendry/mcp-server-spec-driven-development) | ⭐ 439 | 0 | Spec-Driven Development MCP Server, not just Vibe Coding |
 | [mcp-server](https://github.com/mapbox/mcp-server) | ⭐ 381 | 0 | Mapbox Model Context Protocol (MCP) server |
 | [OpenSCAD-MCP-Server](https://github.com/jhacksman/OpenSCAD-MCP-Server) | ⭐ 232 | 0 | Devin's attempt at creating an OpenSCAD MCP Server that takes a user prompt and  |
@@ -188,32 +190,32 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 |--------|-------|---------|-------------|
 | [memory-bank-mcp](https://github.com/alioshr/memory-bank-mcp) | ⭐ 924 | 0 | A Model Context Protocol (MCP) server implementation for remote memory bank mana |
 
-### Other (162 servers)
+### Other (160 servers)
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
-| [worldmonitor](https://github.com/koala73/worldmonitor) | ⭐ 96.6k | 89 | Open-source real-time global intelligence dashboard, REST API, and MCP server —  |
-| [servers](https://github.com/modelcontextprotocol/servers) | ⭐ 93.3k | 75 | Model Context Protocol Reference Servers |
+| [worldmonitor](https://github.com/koala73/worldmonitor) | ⭐ 96.7k | 89 | Open-source real-time global intelligence dashboard, REST API, and MCP server —  |
+| [servers](https://github.com/modelcontextprotocol/servers) | ⭐ 93.4k | 75 | Model Context Protocol Reference Servers |
 | [activepieces](https://github.com/activepieces/activepieces) | ⭐ 26.4k | 73 | AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • A |
 | [autoclip](https://github.com/zhouxiaoka/autoclip) | ⭐ 25.8k | 75 | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP se |
 | [n8n-mcp](https://github.com/czlonkowski/n8n-mcp) | ⭐ 23.5k | 89 | MCP server that lets Claude, ChatGPT, Cursor and other AI assistants operate n8n |
-| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | ⭐ 19.2k | 71 | A library of Agent Skills designed to work with the Stitch MCP server. Each skil |
-| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | ⭐ 18.1k | 74 | MCP for xiaohongshu.com |
+| [stitch-skills](https://github.com/google-labs-code/stitch-skills) | ⭐ 19.3k | 71 | A library of Agent Skills designed to work with the Stitch MCP server. Each skil |
+| [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | ⭐ 18.2k | 73 | MCP for xiaohongshu.com |
 | [Figma-Context-MCP](https://github.com/GLips/Figma-Context-MCP) | ⭐ 16.5k | 89 | MCP server to provide Figma layout information to AI coding agents like Cursor |
-| [aisuite](https://github.com/andrewyng/aisuite) | ⭐ 16.5k | 73 | Simple, unified interface to multiple Generative AI providers  |
+| [aisuite](https://github.com/andrewyng/aisuite) | ⭐ 16.5k | 72 | Simple, unified interface to multiple Generative AI providers  |
 | [ida-pro-mcp](https://github.com/mrexodia/ida-pro-mcp) | ⭐ 13.9k | 86 | AI-powered reverse engineering assistant that bridges IDA Pro with language mode |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | ⭐ 13.4k | 89 | MCP Server for Computer Use in Windows |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | ⭐ 13.4k | 88 | MCP Server for Computer Use in Windows |
 | [inspector](https://github.com/modelcontextprotocol/inspector) | ⭐ 11.6k | 75 | Deterministic testing tools for MCP servers |
 | [critical](https://github.com/addyosmani/critical) | ⭐ 10.3k | 89 | Extract & Inline Critical-path CSS in HTML pages |
 | [awesome-blender](https://github.com/agmmnn/awesome-blender) | ⭐ 8.3k | 64 | 🐵 A curated list of awesome Blender add-ons, 3D assets, tutorials, and AI/MCP to |
 | [Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH) | ⭐ 8.0k | 51 | MCP 资源精选， MCP指南，Claude MCP，MCP Servers, MCP Clients |
-| *...and 147 more* | | | |
+| *...and 145 more* | | | |
 
 ### Productivity (19 servers)
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
-| [TrendRadar](https://github.com/sansan0/TrendRadar) | ⭐ 65.1k | 79 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS,  |
+| [TrendRadar](https://github.com/sansan0/TrendRadar) | ⭐ 65.3k | 79 | ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS,  |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | ⭐ 6.3k | 89 | MCP server for Atlassian tools (Confluence, Jira) |
 | [google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp) | ⭐ 4.1k | 88 | MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query |
 | [google_workspace_mcp](https://github.com/taylorwilsdon/google_workspace_mcp) | ⭐ 3.7k | 0 | Control Gmail, Google Calendar, Docs, Sheets, Slides, Chat, Forms, Tasks, Search |
@@ -224,27 +226,28 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | [start-ui-web](https://github.com/BearStudio/start-ui-web) | ⭐ 1.8k | 0 | 🚀 Start UI [web] is an opinionated UI starter from the 🐻 BearStudio Team with ⚙️ |
 | [keeper.sh](https://github.com/ridafkih/keeper.sh) | ⭐ 1.5k | 0 | Calendar sync tool & universal calendar MCP server. Aggregate, sync and control  |
 | [phantom](https://github.com/ghostwright/phantom) | ⭐ 1.5k | 0 | An AI co-worker with its own computer. Self-evolving, persistent memory, MCP ser |
-| [mcp-email-server](https://github.com/Wh1isper/mcp-email-server) | ⭐ 469 | 0 | Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code |
+| [mcp-email-server](https://github.com/Wh1isper/mcp-email-server) | ⭐ 471 | 0 | Local multi-account email MCP server (IMAP/SMTP) for Claude Desktop, Claude Code |
 | [Google-Scholar-MCP-Server](https://github.com/JackKuo666/Google-Scholar-MCP-Server) | ⭐ 442 | 0 | A MCP Server for Google Scholar: 🔍 Enable AI assistants to search and access Goo |
-| [nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) | ⭐ 421 | 0 | AI image generation MCP server powered by Google Gemini, with smart model select |
+| [nanobanana-mcp-server](https://github.com/zhongweili/nanobanana-mcp-server) | ⭐ 422 | 0 | AI image generation MCP server powered by Google Gemini, with smart model select |
 | [mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) | ⭐ 298 | 0 | A Model Context Protocol (MCP) server providing access to Google Search Console |
 | *...and 4 more* | | | |
 
-### Security (4 servers)
+### Security (5 servers)
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
 | [obsidian-local-rest-api](https://github.com/coddingtonbear/obsidian-local-rest-api) | ⭐ 3.3k | 0 | A secure REST API and Model Context Protocol (MCP) server for your vault. |
 | [mcpvault](https://github.com/bitbonsai/mcpvault) | ⭐ 1.8k | 0 | A lightweight Model Context Protocol (MCP) server for safe Obsidian vault access |
 | [Gmail-MCP-Server](https://github.com/GongRzhe/Gmail-MCP-Server) | ⭐ 1.2k | 0 | A Model Context Protocol (MCP) server for Gmail integration in Claude Desktop wi |
+| [awesome-remote-mcp-servers](https://github.com/NHTanvir/awesome-remote-mcp-servers) | ⭐ 217 | 0 | awesome-remote-mcp-servers is a curated list of hosted remote MCP servers: endpo |
 | [streamable-mcp-server-template](https://github.com/iceener/streamable-mcp-server-template) | ⭐ 164 | 0 | Production-ready MCP server template with Streamable HTTP transport. Supports No |
 
-### Web (52 servers)
+### Web (51 servers)
 
 | Server | Stars | Quality | Description |
 |--------|-------|---------|-------------|
 | [playwright-mcp](https://github.com/microsoft/playwright-mcp) | ⭐ 41.7k | 90 | Playwright MCP server |
-| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | ⭐ 23.4k | 87 | The Apify MCP server enables your AI agents to extract data from social media, s |
+| [apify-mcp-server](https://github.com/apify/apify-mcp-server) | ⭐ 23.5k | 87 | The Apify MCP server enables your AI agents to extract data from social media, s |
 | [mcp-chrome](https://github.com/hangwin/mcp-chrome) | ⭐ 12.6k | 53 | Chrome MCP Server is a Chrome extension-based Model Context Protocol (MCP) serve |
 | [firecrawl-mcp-server](https://github.com/firecrawl/firecrawl-mcp-server) | ⭐ 8.2k | 82 | Official Firecrawl MCP server, the context API for AI agents: search, scrape, an |
 | [mcp](https://github.com/BrowserMCP/mcp) | ⭐ 7.6k | 64 | Browser MCP is a Model Context Provider (MCP) server that allows AI applications |
@@ -257,8 +260,8 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | [mcp-server-browserbase](https://github.com/browserbase/mcp-server-browserbase) | ⭐ 3.4k | 0 | Allow LLMs to control a browser with Browserbase and Stagehand |
 | [js-reverse-mcp](https://github.com/zhizhuodemao/js-reverse-mcp) | ⭐ 3.2k | 0 | AI Agent-first JS 逆向 MCP Server：有头 Chrome 调试、断点、网络/WebSocket 分析、Patchright 反检测，可 |
 | [brightdata-mcp](https://github.com/brightdata/brightdata-mcp) | ⭐ 2.8k | 0 | A powerful Model Context Protocol (MCP) server that provides an all-in-one solut |
-| [12306-mcp](https://github.com/Joooook/12306-mcp) | ⭐ 2.6k | 0 | This is a 12306 ticket search server based on the Model Context Protocol (MCP). |
-| *...and 37 more* | | | |
+| [everyinfra-agent-plugins](https://github.com/everyinfra/everyinfra-agent-plugins) | ⭐ 2.6k | 0 | EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, |
+| *...and 36 more* | | | |
 
 ---
 
@@ -267,24 +270,24 @@ based on documentation, tests, CI, maintenance activity, and community adoption.
 | Server | README | License | Tests | CI | Releases | Stars | Recency | Issues | **Total** |
 |--------|:------:|:-------:|:-----:|:--:|:--------:|:-----:|:-------:|:------:|:---------:|
 | **private-gpt** | ✅ | ✅ | ✅ | ✅ | ✅ | 57.7k | today | 1246/1250 | **90** |
-| **bla** | ✅ | ✅ | ✅ | ✅ | ✅ | 9.5k | today | 40/40 | **90** |
-| **gemini-notebook-mcp-cli** | ✅ | ✅ | ✅ | ✅ | ✅ | 6.8k | today | 198/198 | **90** |
+| **Douyin_TikTok_Download_API** | ✅ | ✅ | ✅ | ✅ | ✅ | 22.2k | today | 668/671 | **90** |
+| **excel-mcp-server** | ✅ | ✅ | ✅ | ✅ | ✅ | 4.5k | today | 131/131 | **90** |
 | **dembrandt** | ✅ | ✅ | ✅ | ✅ | ✅ | 4.4k | today | 28/28 | **90** |
-| **Douyin_TikTok_Download_API** | ✅ | ✅ | ✅ | ✅ | ✅ | 22.2k | yesterday | 668/671 | **90** |
-| **excel-mcp-server** | ✅ | ✅ | ✅ | ✅ | ✅ | 4.5k | yesterday | 130/130 | **90** |
-| **playwright-mcp** | ✅ | ✅ | ✅ | ✅ | ✅ | 41.7k | 2d ago | 973/973 | **90** |
+| **bla** | ✅ | ✅ | ✅ | ✅ | ✅ | 9.5k | yesterday | 40/40 | **90** |
+| **gemini-notebook-mcp-cli** | ✅ | ✅ | ✅ | ✅ | ✅ | 6.8k | yesterday | 198/198 | **90** |
+| **gpt-researcher** | ✅ | ✅ | ✅ | ✅ | ✅ | 31.4k | today | 825/843 | **90** |
 | **AiSOC** | ✅ | ✅ | ✅ | ✅ | ✅ | 10.1k | today | 165/169 | **90** |
 | **FinanceToolkit** | ✅ | ✅ | ✅ | ✅ | ✅ | 5.7k | today | 210/214 | **90** |
-| **davinci-resolve-mcp** | ✅ | ✅ | ✅ | ✅ | ✅ | 5.1k | today | 170/173 | **90** |
+| **playwright-mcp** | ✅ | ✅ | ✅ | ✅ | ✅ | 41.7k | 3d ago | 975/978 | **90** |
 
 ---
 
 ## 💡 Key Insights
 
-- **Most popular**: [worldmonitor](https://github.com/koala73/worldmonitor) with 96.6k stars
+- **Most popular**: [worldmonitor](https://github.com/koala73/worldmonitor) with 96.7k stars
 - **Highest quality**: [private-gpt](https://github.com/zylon-ai/private-gpt) with a score of 90/100
-- **Largest category**: `other` with 162 servers
-- **New this month**: 3 servers — the ecosystem is growing fast
+- **Largest category**: `other` with 160 servers
+- **New this month**: 5 servers — the ecosystem is growing fast
 - **Archived/abandoned**: 20 servers are no longer maintained
 
 ---
@@ -332,6 +335,6 @@ seed_repos:
 
 ---
 
-*Powered by GitHub Actions · Scanned daily · Last run: 2026-12-31 15:18 UTC*
+*Powered by GitHub Actions · Scanned daily · Last run: 2027-01-01 15:49 UTC*
 
 *Built to solve the MCP ecosystem's [discovery gap](https://blog.modelcontextprotocol.io/posts/2026-mcp-roadmap/) — because the protocol's own roadmap says discoverability is a top priority.*
